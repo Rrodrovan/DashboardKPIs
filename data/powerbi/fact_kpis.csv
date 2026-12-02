@@ -1,0 +1,313 @@
+﻿sprint,kpi_id,valor,meta,alerta,estado,puntaje
+S01,velocidad,25.0,40.0,32.0,Crítico,0
+S01,cumplimiento_sprint,65.8,90.0,75.0,Crítico,0
+S01,precision_estimacion,31.5,10.0,20.0,Crítico,0
+S01,lead_time,14.2,7.0,10.0,Crítico,0
+S01,cycle_time,7.4,3.0,5.0,Crítico,0
+S01,tiempo_revision_pr,19.1,8.0,16.0,Crítico,0
+S01,exito_builds,82.9,95.0,85.0,Crítico,0
+S01,frecuencia_despliegue,2.0,4.0,2.0,En alerta,50
+S01,tasa_fallo_cambios,50.0,15.0,30.0,Crítico,0
+S01,mttr,10.8,4.0,8.0,Crítico,0
+S01,densidad_defectos,4.17,2.0,4.0,Crítico,0
+S01,dre,73.3,90.0,80.0,Crítico,0
+S01,completitud_funcional,68.3,95.0,85.0,Crítico,0
+S01,tiempo_respuesta,1943.0,800.0,1500.0,Crítico,0
+S01,uso_cpu,82.2,60.0,80.0,Crítico,0
+S01,interoperabilidad,85.0,98.0,90.0,Crítico,0
+S01,exito_tareas,67.5,90.0,75.0,Crítico,0
+S01,sus,61.3,75.0,68.0,Crítico,0
+S01,disponibilidad,97.73,99.5,98.5,Crítico,0
+S01,mtbf,67.2,150.0,80.0,Crítico,0
+S01,vulnerabilidades,6.0,0.0,2.0,Crítico,0
+S01,endpoints_auth,85.0,100.0,95.0,Crítico,0
+S01,cobertura,42.1,80.0,60.0,Crítico,0
+S01,complejidad,17.2,10.0,15.0,Crítico,0
+S01,deuda_tecnica,141.0,40.0,80.0,Crítico,0
+S01,tiempo_instalacion,94.0,30.0,60.0,Crítico,0
+S02,velocidad,26.0,40.0,32.0,Crítico,0
+S02,cumplimiento_sprint,78.8,90.0,75.0,En alerta,50
+S02,precision_estimacion,26.6,10.0,20.0,Crítico,0
+S02,lead_time,11.8,7.0,10.0,Crítico,0
+S02,cycle_time,5.6,3.0,5.0,Crítico,0
+S02,tiempo_revision_pr,17.2,8.0,16.0,Crítico,0
+S02,exito_builds,78.7,95.0,85.0,Crítico,0
+S02,frecuencia_despliegue,2.0,4.0,2.0,En alerta,50
+S02,tasa_fallo_cambios,0.0,15.0,30.0,Cumple,100
+S02,mttr,8.8,4.0,8.0,Crítico,0
+S02,densidad_defectos,5.56,2.0,4.0,Crítico,0
+S02,dre,80.0,90.0,80.0,En alerta,50
+S02,completitud_funcional,73.0,95.0,85.0,Crítico,0
+S02,tiempo_respuesta,1775.0,800.0,1500.0,Crítico,0
+S02,uso_cpu,82.4,60.0,80.0,Crítico,0
+S02,interoperabilidad,88.4,98.0,90.0,Crítico,0
+S02,exito_tareas,67.5,90.0,75.0,Crítico,0
+S02,sus,63.4,75.0,68.0,Crítico,0
+S02,disponibilidad,97.77,99.5,98.5,Crítico,0
+S02,mtbf,67.2,150.0,80.0,Crítico,0
+S02,vulnerabilidades,5.0,0.0,2.0,Crítico,0
+S02,endpoints_auth,86.4,100.0,95.0,Crítico,0
+S02,cobertura,44.5,80.0,60.0,Crítico,0
+S02,complejidad,16.5,10.0,15.0,Crítico,0
+S02,deuda_tecnica,123.0,40.0,80.0,Crítico,0
+S02,tiempo_instalacion,85.0,30.0,60.0,Crítico,0
+S03,velocidad,29.0,40.0,32.0,Crítico,0
+S03,cumplimiento_sprint,72.5,90.0,75.0,Crítico,0
+S03,precision_estimacion,21.8,10.0,20.0,Crítico,0
+S03,lead_time,10.4,7.0,10.0,Crítico,0
+S03,cycle_time,5.5,3.0,5.0,Crítico,0
+S03,tiempo_revision_pr,20.3,8.0,16.0,Crítico,0
+S03,exito_builds,81.2,95.0,85.0,Crítico,0
+S03,frecuencia_despliegue,1.0,4.0,2.0,Crítico,0
+S03,tasa_fallo_cambios,0.0,15.0,30.0,Cumple,100
+S03,mttr,9.4,4.0,8.0,Crítico,0
+S03,densidad_defectos,5.45,2.0,4.0,Crítico,0
+S03,dre,85.7,90.0,80.0,En alerta,50
+S03,completitud_funcional,73.8,95.0,85.0,Crítico,0
+S03,tiempo_respuesta,1687.0,800.0,1500.0,Crítico,0
+S03,uso_cpu,79.6,60.0,80.0,En alerta,50
+S03,interoperabilidad,88.2,98.0,90.0,Crítico,0
+S03,exito_tareas,72.5,90.0,75.0,Crítico,0
+S03,sus,65.6,75.0,68.0,Crítico,0
+S03,disponibilidad,98.03,99.5,98.5,Crítico,0
+S03,mtbf,67.2,150.0,80.0,Crítico,0
+S03,vulnerabilidades,4.0,0.0,2.0,Crítico,0
+S03,endpoints_auth,87.0,100.0,95.0,Crítico,0
+S03,cobertura,50.2,80.0,60.0,Crítico,0
+S03,complejidad,15.5,10.0,15.0,Crítico,0
+S03,deuda_tecnica,123.0,40.0,80.0,Crítico,0
+S03,tiempo_instalacion,79.0,30.0,60.0,Crítico,0
+S04,velocidad,31.0,40.0,32.0,Crítico,0
+S04,cumplimiento_sprint,81.6,90.0,75.0,En alerta,50
+S04,precision_estimacion,22.3,10.0,20.0,Crítico,0
+S04,lead_time,10.5,7.0,10.0,Crítico,0
+S04,cycle_time,4.6,3.0,5.0,En alerta,50
+S04,tiempo_revision_pr,14.1,8.0,16.0,En alerta,50
+S04,exito_builds,84.8,95.0,85.0,Crítico,0
+S04,frecuencia_despliegue,2.0,4.0,2.0,En alerta,50
+S04,tasa_fallo_cambios,50.0,15.0,30.0,Crítico,0
+S04,mttr,8.6,4.0,8.0,Crítico,0
+S04,densidad_defectos,5.07,2.0,4.0,Crítico,0
+S04,dre,78.9,90.0,80.0,Crítico,0
+S04,completitud_funcional,80.9,95.0,85.0,Crítico,0
+S04,tiempo_respuesta,1714.0,800.0,1500.0,Crítico,0
+S04,uso_cpu,80.7,60.0,80.0,Crítico,0
+S04,interoperabilidad,90.9,98.0,90.0,En alerta,50
+S04,exito_tareas,72.5,90.0,75.0,Crítico,0
+S04,sus,67.7,75.0,68.0,Crítico,0
+S04,disponibilidad,98.11,99.5,98.5,Crítico,0
+S04,mtbf,56.0,150.0,80.0,Crítico,0
+S04,vulnerabilidades,3.0,0.0,2.0,Crítico,0
+S04,endpoints_auth,88.0,100.0,95.0,Crítico,0
+S04,cobertura,52.4,80.0,60.0,Crítico,0
+S04,complejidad,14.6,10.0,15.0,En alerta,50
+S04,deuda_tecnica,107.0,40.0,80.0,Crítico,0
+S04,tiempo_instalacion,79.0,30.0,60.0,Crítico,0
+S05,velocidad,32.0,40.0,32.0,En alerta,50
+S05,cumplimiento_sprint,78.0,90.0,75.0,En alerta,50
+S05,precision_estimacion,20.9,10.0,20.0,Crítico,0
+S05,lead_time,10.2,7.0,10.0,Crítico,0
+S05,cycle_time,4.9,3.0,5.0,En alerta,50
+S05,tiempo_revision_pr,15.2,8.0,16.0,En alerta,50
+S05,exito_builds,87.5,95.0,85.0,En alerta,50
+S05,frecuencia_despliegue,3.0,4.0,2.0,En alerta,50
+S05,tasa_fallo_cambios,33.3,15.0,30.0,Crítico,0
+S05,mttr,7.9,4.0,8.0,En alerta,50
+S05,densidad_defectos,5.0,2.0,4.0,Crítico,0
+S05,dre,81.0,90.0,80.0,En alerta,50
+S05,completitud_funcional,77.5,95.0,85.0,Crítico,0
+S05,tiempo_respuesta,1485.0,800.0,1500.0,En alerta,50
+S05,uso_cpu,70.1,60.0,80.0,En alerta,50
+S05,interoperabilidad,91.4,98.0,90.0,En alerta,50
+S05,exito_tareas,75.0,90.0,75.0,En alerta,50
+S05,sus,65.6,75.0,68.0,Crítico,0
+S05,disponibilidad,98.22,99.5,98.5,Crítico,0
+S05,mtbf,67.2,150.0,80.0,Crítico,0
+S05,vulnerabilidades,4.0,0.0,2.0,Crítico,0
+S05,endpoints_auth,92.6,100.0,95.0,Crítico,0
+S05,cobertura,58.0,80.0,60.0,Crítico,0
+S05,complejidad,14.0,10.0,15.0,En alerta,50
+S05,deuda_tecnica,95.0,40.0,80.0,Crítico,0
+S05,tiempo_instalacion,63.0,30.0,60.0,Crítico,0
+S06,velocidad,36.0,40.0,32.0,En alerta,50
+S06,cumplimiento_sprint,90.0,90.0,75.0,Cumple,100
+S06,precision_estimacion,17.7,10.0,20.0,En alerta,50
+S06,lead_time,8.3,7.0,10.0,En alerta,50
+S06,cycle_time,4.5,3.0,5.0,En alerta,50
+S06,tiempo_revision_pr,11.6,8.0,16.0,En alerta,50
+S06,exito_builds,92.3,95.0,85.0,En alerta,50
+S06,frecuencia_despliegue,3.0,4.0,2.0,En alerta,50
+S06,tasa_fallo_cambios,0.0,15.0,30.0,Cumple,100
+S06,mttr,8.4,4.0,8.0,Crítico,0
+S06,densidad_defectos,4.59,2.0,4.0,Crítico,0
+S06,dre,82.1,90.0,80.0,En alerta,50
+S06,completitud_funcional,83.8,95.0,85.0,Crítico,0
+S06,tiempo_respuesta,1438.0,800.0,1500.0,En alerta,50
+S06,uso_cpu,70.9,60.0,80.0,En alerta,50
+S06,interoperabilidad,91.1,98.0,90.0,En alerta,50
+S06,exito_tareas,80.0,90.0,75.0,En alerta,50
+S06,sus,68.1,75.0,68.0,En alerta,50
+S06,disponibilidad,98.71,99.5,98.5,En alerta,50
+S06,mtbf,67.2,150.0,80.0,Crítico,0
+S06,vulnerabilidades,3.0,0.0,2.0,Crítico,0
+S06,endpoints_auth,92.9,100.0,95.0,Crítico,0
+S06,cobertura,59.7,80.0,60.0,Crítico,0
+S06,complejidad,13.9,10.0,15.0,En alerta,50
+S06,deuda_tecnica,86.0,40.0,80.0,Crítico,0
+S06,tiempo_instalacion,64.0,30.0,60.0,Crítico,0
+S07,velocidad,34.0,40.0,32.0,En alerta,50
+S07,cumplimiento_sprint,89.5,90.0,75.0,En alerta,50
+S07,precision_estimacion,17.4,10.0,20.0,En alerta,50
+S07,lead_time,10.0,7.0,10.0,En alerta,50
+S07,cycle_time,4.9,3.0,5.0,En alerta,50
+S07,tiempo_revision_pr,12.7,8.0,16.0,En alerta,50
+S07,exito_builds,92.0,95.0,85.0,En alerta,50
+S07,frecuencia_despliegue,3.0,4.0,2.0,En alerta,50
+S07,tasa_fallo_cambios,33.3,15.0,30.0,Crítico,0
+S07,mttr,6.0,4.0,8.0,En alerta,50
+S07,densidad_defectos,4.61,2.0,4.0,Crítico,0
+S07,dre,90.2,90.0,80.0,Cumple,100
+S07,completitud_funcional,84.2,95.0,85.0,Crítico,0
+S07,tiempo_respuesta,1308.0,800.0,1500.0,En alerta,50
+S07,uso_cpu,60.8,60.0,80.0,En alerta,50
+S07,interoperabilidad,93.2,98.0,90.0,En alerta,50
+S07,exito_tareas,82.5,90.0,75.0,En alerta,50
+S07,sus,69.1,75.0,68.0,En alerta,50
+S07,disponibilidad,98.59,99.5,98.5,En alerta,50
+S07,mtbf,112.0,150.0,80.0,En alerta,50
+S07,vulnerabilidades,3.0,0.0,2.0,Crítico,0
+S07,endpoints_auth,93.3,100.0,95.0,Crítico,0
+S07,cobertura,64.5,80.0,60.0,En alerta,50
+S07,complejidad,12.5,10.0,15.0,En alerta,50
+S07,deuda_tecnica,76.0,40.0,80.0,En alerta,50
+S07,tiempo_instalacion,54.0,30.0,60.0,En alerta,50
+S08,velocidad,38.0,40.0,32.0,En alerta,50
+S08,cumplimiento_sprint,84.4,90.0,75.0,En alerta,50
+S08,precision_estimacion,15.8,10.0,20.0,En alerta,50
+S08,lead_time,8.0,7.0,10.0,En alerta,50
+S08,cycle_time,4.3,3.0,5.0,En alerta,50
+S08,tiempo_revision_pr,13.3,8.0,16.0,En alerta,50
+S08,exito_builds,90.7,95.0,85.0,En alerta,50
+S08,frecuencia_despliegue,3.0,4.0,2.0,En alerta,50
+S08,tasa_fallo_cambios,33.3,15.0,30.0,Crítico,0
+S08,mttr,5.4,4.0,8.0,En alerta,50
+S08,densidad_defectos,4.3,2.0,4.0,Crítico,0
+S08,dre,85.0,90.0,80.0,En alerta,50
+S08,completitud_funcional,88.6,95.0,85.0,En alerta,50
+S08,tiempo_respuesta,1140.0,800.0,1500.0,En alerta,50
+S08,uso_cpu,63.9,60.0,80.0,En alerta,50
+S08,interoperabilidad,93.6,98.0,90.0,En alerta,50
+S08,exito_tareas,85.0,90.0,75.0,En alerta,50
+S08,sus,72.6,75.0,68.0,En alerta,50
+S08,disponibilidad,99.0,99.5,98.5,En alerta,50
+S08,mtbf,112.0,150.0,80.0,En alerta,50
+S08,vulnerabilidades,2.0,0.0,2.0,En alerta,50
+S08,endpoints_auth,96.8,100.0,95.0,En alerta,50
+S08,cobertura,65.9,80.0,60.0,En alerta,50
+S08,complejidad,12.3,10.0,15.0,En alerta,50
+S08,deuda_tecnica,68.0,40.0,80.0,En alerta,50
+S08,tiempo_instalacion,57.0,30.0,60.0,En alerta,50
+S09,velocidad,32.0,40.0,32.0,En alerta,50
+S09,cumplimiento_sprint,78.0,90.0,75.0,En alerta,50
+S09,precision_estimacion,11.8,10.0,20.0,En alerta,50
+S09,lead_time,10.6,7.0,10.0,Crítico,0
+S09,cycle_time,4.0,3.0,5.0,En alerta,50
+S09,tiempo_revision_pr,10.5,8.0,16.0,En alerta,50
+S09,exito_builds,91.7,95.0,85.0,En alerta,50
+S09,frecuencia_despliegue,3.0,4.0,2.0,En alerta,50
+S09,tasa_fallo_cambios,0.0,15.0,30.0,Cumple,100
+S09,mttr,5.2,4.0,8.0,En alerta,50
+S09,densidad_defectos,3.98,2.0,4.0,En alerta,50
+S09,dre,94.9,90.0,80.0,Cumple,100
+S09,completitud_funcional,90.2,95.0,85.0,En alerta,50
+S09,tiempo_respuesta,1070.0,800.0,1500.0,En alerta,50
+S09,uso_cpu,63.5,60.0,80.0,En alerta,50
+S09,interoperabilidad,94.7,98.0,90.0,En alerta,50
+S09,exito_tareas,85.0,90.0,75.0,En alerta,50
+S09,sus,72.6,75.0,68.0,En alerta,50
+S09,disponibilidad,99.23,99.5,98.5,En alerta,50
+S09,mtbf,112.0,150.0,80.0,En alerta,50
+S09,vulnerabilidades,2.0,0.0,2.0,En alerta,50
+S09,endpoints_auth,97.0,100.0,95.0,En alerta,50
+S09,cobertura,71.2,80.0,60.0,En alerta,50
+S09,complejidad,11.3,10.0,15.0,En alerta,50
+S09,deuda_tecnica,63.0,40.0,80.0,En alerta,50
+S09,tiempo_instalacion,38.0,30.0,60.0,En alerta,50
+S10,velocidad,34.0,40.0,32.0,En alerta,50
+S10,cumplimiento_sprint,85.0,90.0,75.0,En alerta,50
+S10,precision_estimacion,14.2,10.0,20.0,En alerta,50
+S10,lead_time,8.8,7.0,10.0,En alerta,50
+S10,cycle_time,3.2,3.0,5.0,En alerta,50
+S10,tiempo_revision_pr,10.1,8.0,16.0,En alerta,50
+S10,exito_builds,93.3,95.0,85.0,En alerta,50
+S10,frecuencia_despliegue,5.0,4.0,2.0,Cumple,100
+S10,tasa_fallo_cambios,20.0,15.0,30.0,En alerta,50
+S10,mttr,5.2,4.0,8.0,En alerta,50
+S10,densidad_defectos,4.74,2.0,4.0,Crítico,0
+S10,dre,88.9,90.0,80.0,En alerta,50
+S10,completitud_funcional,91.8,95.0,85.0,En alerta,50
+S10,tiempo_respuesta,809.0,800.0,1500.0,En alerta,50
+S10,uso_cpu,61.7,60.0,80.0,En alerta,50
+S10,interoperabilidad,97.1,98.0,90.0,En alerta,50
+S10,exito_tareas,85.0,90.0,75.0,En alerta,50
+S10,sus,74.3,75.0,68.0,En alerta,50
+S10,disponibilidad,99.08,99.5,98.5,En alerta,50
+S10,mtbf,112.0,150.0,80.0,En alerta,50
+S10,vulnerabilidades,1.0,0.0,2.0,En alerta,50
+S10,endpoints_auth,97.1,100.0,95.0,En alerta,50
+S10,cobertura,75.8,80.0,60.0,En alerta,50
+S10,complejidad,10.6,10.0,15.0,En alerta,50
+S10,deuda_tecnica,52.0,40.0,80.0,En alerta,50
+S10,tiempo_instalacion,30.0,30.0,60.0,Cumple,100
+S11,velocidad,37.0,40.0,32.0,En alerta,50
+S11,cumplimiento_sprint,86.0,90.0,75.0,En alerta,50
+S11,precision_estimacion,11.4,10.0,20.0,En alerta,50
+S11,lead_time,6.9,7.0,10.0,Cumple,100
+S11,cycle_time,3.0,3.0,5.0,Cumple,100
+S11,tiempo_revision_pr,8.9,8.0,16.0,En alerta,50
+S11,exito_builds,98.4,95.0,85.0,Cumple,100
+S11,frecuencia_despliegue,5.0,4.0,2.0,Cumple,100
+S11,tasa_fallo_cambios,0.0,15.0,30.0,Cumple,100
+S11,mttr,4.8,4.0,8.0,En alerta,50
+S11,densidad_defectos,4.24,2.0,4.0,Crítico,0
+S11,dre,88.1,90.0,80.0,En alerta,50
+S11,completitud_funcional,92.0,95.0,85.0,En alerta,50
+S11,tiempo_respuesta,749.0,800.0,1500.0,Cumple,100
+S11,uso_cpu,60.9,60.0,80.0,En alerta,50
+S11,interoperabilidad,97.2,98.0,90.0,En alerta,50
+S11,exito_tareas,90.0,90.0,75.0,Cumple,100
+S11,sus,76.8,75.0,68.0,Cumple,100
+S11,disponibilidad,99.34,99.5,98.5,En alerta,50
+S11,mtbf,112.0,150.0,80.0,En alerta,50
+S11,vulnerabilidades,0.0,0.0,2.0,Cumple,100
+S11,endpoints_auth,100.0,100.0,95.0,Cumple,100
+S11,cobertura,78.9,80.0,60.0,En alerta,50
+S11,complejidad,9.9,10.0,15.0,Cumple,100
+S11,deuda_tecnica,47.0,40.0,80.0,En alerta,50
+S11,tiempo_instalacion,30.0,30.0,60.0,Cumple,100
+S12,velocidad,39.0,40.0,32.0,En alerta,50
+S12,cumplimiento_sprint,86.7,90.0,75.0,En alerta,50
+S12,precision_estimacion,6.6,10.0,20.0,Cumple,100
+S12,lead_time,4.4,7.0,10.0,Cumple,100
+S12,cycle_time,3.1,3.0,5.0,En alerta,50
+S12,tiempo_revision_pr,6.9,8.0,16.0,Cumple,100
+S12,exito_builds,95.8,95.0,85.0,Cumple,100
+S12,frecuencia_despliegue,6.0,4.0,2.0,Cumple,100
+S12,tasa_fallo_cambios,16.7,15.0,30.0,En alerta,50
+S12,mttr,2.4,4.0,8.0,Cumple,100
+S12,densidad_defectos,3.86,2.0,4.0,En alerta,50
+S12,dre,92.3,90.0,80.0,Cumple,100
+S12,completitud_funcional,94.4,95.0,85.0,En alerta,50
+S12,tiempo_respuesta,470.0,800.0,1500.0,Cumple,100
+S12,uso_cpu,55.6,60.0,80.0,Cumple,100
+S12,interoperabilidad,98.7,98.0,90.0,Cumple,100
+S12,exito_tareas,95.0,90.0,75.0,Cumple,100
+S12,sus,78.0,75.0,68.0,Cumple,100
+S12,disponibilidad,99.71,99.5,98.5,Cumple,100
+S12,mtbf,168.0,150.0,80.0,Cumple,100
+S12,vulnerabilidades,0.0,0.0,2.0,Cumple,100
+S12,endpoints_auth,100.0,100.0,95.0,Cumple,100
+S12,cobertura,83.3,80.0,60.0,Cumple,100
+S12,complejidad,9.8,10.0,15.0,Cumple,100
+S12,deuda_tecnica,28.0,40.0,80.0,Cumple,100
+S12,tiempo_instalacion,25.0,30.0,60.0,Cumple,100

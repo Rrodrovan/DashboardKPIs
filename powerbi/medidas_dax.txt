@@ -1,0 +1,41 @@
+// Medidas DAX para el reporte de KPIs en Power BI (crearlas en la tabla fact_kpis)
+// Relaciones: fact_kpis[kpi_id] -> dim_kpis[kpi_id]  y  fact_kpis[sprint] -> dim_sprints[sprint]  (muchos a uno)
+// En dim_sprints: ordenar la columna "sprint" por "orden". En dim_kpis: ordenar "kpi" por "orden".
+
+Valor = AVERAGE ( fact_kpis[valor] )
+
+Meta = AVERAGE ( fact_kpis[meta] )
+
+Umbral alerta = AVERAGE ( fact_kpis[alerta] )
+
+Índice de cumplimiento = AVERAGE ( fact_kpis[puntaje] )
+
+KPIs que cumplen = CALCULATE ( COUNTROWS ( fact_kpis ), fact_kpis[estado] = "Cumple" )
+
+KPIs en alerta = CALCULATE ( COUNTROWS ( fact_kpis ), fact_kpis[estado] = "En alerta" )
+
+KPIs críticos = CALCULATE ( COUNTROWS ( fact_kpis ), fact_kpis[estado] = "Crítico" )
+
+// Último sprint disponible (útil para tarjetas sin segmentador)
+Último sprint = MAX ( dim_sprints[orden] )
+
+Valor último sprint =
+VAR ult = [Último sprint]
+RETURN CALCULATE ( [Valor], dim_sprints[orden] = ult )
+
+// Variación contra el sprint anterior
+Valor sprint anterior =
+VAR actual = MAX ( dim_sprints[orden] )
+RETURN CALCULATE ( [Valor], FILTER ( ALL ( dim_sprints ), dim_sprints[orden] = actual - 1 ) )
+
+Variación = [Valor] - [Valor sprint anterior]
+
+// Color del semáforo (Formato condicional -> Color de fondo/fuente -> Valor de campo)
+Color semáforo =
+SWITCH (
+    SELECTEDVALUE ( fact_kpis[estado] ),
+    "Cumple", "#1F9D55",
+    "En alerta", "#D4A017",
+    "Crítico", "#D64545",
+    "#A0AEC0"
+)

@@ -1,0 +1,27 @@
+﻿kpi_id,kpi,grupo,area,subcaracteristica,formula,unidad,mejor_si,orden
+velocidad,Velocidad del equipo,Proceso de software,Planificación y estimación,,Story points completados en el sprint,SP,mayor,1
+cumplimiento_sprint,Cumplimiento del compromiso,Proceso de software,Planificación y estimación,,SP completados / SP comprometidos x 100,%,mayor,2
+precision_estimacion,Desviación de la estimación,Proceso de software,Planificación y estimación,,|horas reales - horas estimadas| / horas estimadas x 100,%,menor,3
+lead_time,Lead time,Proceso de software,Flujo de trabajo,,Días promedio desde que se crea la tarea hasta producción,días,menor,4
+cycle_time,Cycle time,Proceso de software,Flujo de trabajo,,Días promedio desde 'En progreso' hasta 'Hecho',días,menor,5
+tiempo_revision_pr,Tiempo de revisión de PR,Proceso de software,Revisión de código,,Horas de revisión / PRs revisados,h,menor,6
+exito_builds,Builds exitosos,Proceso de software,Integración continua,,Builds OK / builds totales x 100,%,mayor,7
+frecuencia_despliegue,Frecuencia de despliegue,Proceso de software,Entrega (DORA),,Despliegues a producción en el sprint,desp.,mayor,8
+tasa_fallo_cambios,Tasa de fallo de cambios,Proceso de software,Entrega (DORA),,Despliegues fallidos / despliegues x 100,%,menor,9
+mttr,Tiempo medio de recuperación (MTTR),Proceso de software,Entrega (DORA),,Horas promedio para restaurar el servicio tras una falla,h,menor,10
+densidad_defectos,Densidad de defectos,Proceso de software,Pruebas y calidad del proceso,,Defectos totales / KLOC entregadas,def/KLOC,menor,11
+dre,Eficiencia de eliminación de defectos (DRE),Proceso de software,Pruebas y calidad del proceso,,Defectos en pruebas / (defectos en pruebas + en producción) x 100,%,mayor,12
+completitud_funcional,Requisitos implementados,Calidad ISO/IEC 25010,Adecuación funcional,Completitud funcional,Requisitos implementados / requisitos especificados x 100,%,mayor,13
+tiempo_respuesta,Tiempo de respuesta p95,Calidad ISO/IEC 25010,Eficiencia de desempeño,Comportamiento temporal,Percentil 95 del tiempo de respuesta de las peticiones,ms,menor,14
+uso_cpu,Uso promedio de CPU,Calidad ISO/IEC 25010,Eficiencia de desempeño,Utilización de recursos,Promedio de uso de CPU del servidor en horario pico,%,menor,15
+interoperabilidad,Pruebas de integración exitosas,Calidad ISO/IEC 25010,Compatibilidad,Interoperabilidad,Pruebas de integración OK / totales x 100,%,mayor,16
+exito_tareas,Tasa de éxito de tareas,Calidad ISO/IEC 25010,Capacidad de interacción,Operabilidad,Tareas completadas sin ayuda / tareas intentadas x 100,%,mayor,17
+sus,Puntaje SUS,Calidad ISO/IEC 25010,Capacidad de interacción,Aprendizaje / satisfacción,System Usability Scale (0-100),pts,mayor,18
+disponibilidad,Disponibilidad del servicio,Calidad ISO/IEC 25010,Fiabilidad,Disponibilidad,Tiempo en línea / tiempo total x 100,%,mayor,19
+mtbf,Tiempo medio entre fallas (MTBF),Calidad ISO/IEC 25010,Fiabilidad,Madurez,Horas de operación / número de fallas,h,mayor,20
+vulnerabilidades,Vulnerabilidades críticas abiertas,Calidad ISO/IEC 25010,Seguridad,Integridad / confidencialidad,Vulnerabilidades críticas/altas sin corregir (escaneo SAST/DAST),vulns,menor,21
+endpoints_auth,Endpoints protegidos con autenticación,Calidad ISO/IEC 25010,Seguridad,Autenticidad,Endpoints con auth / endpoints que la requieren x 100,%,mayor,22
+cobertura,Cobertura de pruebas,Calidad ISO/IEC 25010,Mantenibilidad,Capacidad de prueba,Líneas cubiertas por pruebas / líneas totales x 100,%,mayor,23
+complejidad,Complejidad ciclomática promedio,Calidad ISO/IEC 25010,Mantenibilidad,Modificabilidad,Promedio de complejidad ciclomática por función,pts,menor,24
+deuda_tecnica,Deuda técnica,Calidad ISO/IEC 25010,Mantenibilidad,Analizabilidad,Horas estimadas para corregir code smells (SonarQube),h,menor,25
+tiempo_instalacion,Tiempo de despliegue en entorno nuevo,Calidad ISO/IEC 25010,Flexibilidad,Instalabilidad,Minutos para levantar el sistema en un entorno limpio,min,menor,26
