@@ -98,13 +98,17 @@ def grafico_velocidad(hasta):
     return fig
 
 
-def panel_sprint(sprint):
-    """Nombre del sprint y su conclusión."""
+TITULO_CONCLUSION = {"proceso": "Conclusión del proceso de software", "iso25010": "Conclusión de la calidad del software (ISO/IEC 25010)"}
+CLAVE_CONCLUSION = {"proceso": "conclusion_proceso", "iso25010": "conclusion_calidad"}
+
+
+def panel_sprint(sprint, grupo):
+    """Nombre del sprint y su conclusión (la del proceso o la de la calidad, según la pestaña)."""
     info = INFO_SPRINT[sprint]
     return html.Div(className="sprint-info", children=[
         html.Div(f"{sprint} · cierre {FECHA_FIN[sprint]}", className="sprint-fecha"),
         html.H2(info["nombre"], className="sprint-nombre"),
-        html.P([html.B("Conclusión del sprint: "), info["conclusion"]]),
+        html.P([html.B(TITULO_CONCLUSION[grupo] + ": "), info[CLAVE_CONCLUSION[grupo]]]),
     ])
 
 
@@ -121,7 +125,7 @@ def seccion_grupo(grupo, sprint, config):
 
     opciones = [{"label": f"{k['area']} — {k['nombre']}", "value": k["id"]} for k in kpis]
     return html.Div([
-        panel_sprint(sprint),
+        panel_sprint(sprint, grupo),
         html.H2(GRUPOS[grupo]),
         conteo_estados(actual),
         html.Div(graficos, className="fila-graficos"),

@@ -3,8 +3,8 @@
 Práctica de Ingeniería de Software II (UAM). El dashboard mide, sprint a sprint, el
 **proceso de ingeniería de software** y la **calidad del producto según ISO/IEC 25010**
 para el proyecto *MediAgenda* (plataforma de citas médicas; datos simulados, 12 sprints).
-Cada sprint tiene un **nombre** y una **conclusión** que explica, con los valores de los KPI,
-qué se logró en ese sprint (se editan en `proyecto.json`).
+Cada sprint tiene un **nombre** y dos **conclusiones** (una del proceso de software y otra de la
+calidad del producto, ISO/IEC 25010) que explican, con los valores de los KPI, qué se logró en ese sprint (se editan en `proyecto.json`).
 
 ## 1. Investigación de herramientas
 

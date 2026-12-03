@@ -72,7 +72,7 @@ def construir_datos() -> dict:
             por_sprint[sprint] = {
                 "info": (f'<div class="sprint-info"><div class="sprint-fecha">{sprint} · cierre {app.FECHA_FIN[sprint]}</div>'
                          f'<h2 class="sprint-nombre">{html.escape(info["nombre"])}</h2>'
-                         f'<p><b>Conclusión del sprint:</b> {html.escape(info["conclusion"])}</p></div>'),
+                         f'<p><b>{app.TITULO_CONCLUSION[grupo]}:</b> {html.escape(info[app.CLAVE_CONCLUSION[grupo]])}</p></div>'),
                 "conteo": _conteo_html(actual),
                 "tarjetas": "".join(_tarjeta_html(k, actual.loc[k["id"]], previo.loc[k["id"]] if previo is not None else None)
                                     for k in kpis),

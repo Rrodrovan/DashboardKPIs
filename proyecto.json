@@ -5,62 +5,74 @@
     {
       "sprint": "S01",
       "nombre": "Arranque y arquitectura",
-      "conclusion": "Punto de partida: 25 de 26 KPI en rojo y 1 en alerta (índice global de 2/100). Es lo esperado al arrancar: velocidad de 25 SP, cumplimiento del compromiso de 65.8 %, tiempo de respuesta de 1943 ms y 6 vulnerabilidades críticas abiertas."
+      "conclusion_proceso": "Línea base del proceso (índice 4/100): 11 de 12 KPI en rojo y solo la frecuencia de despliegue en alerta. Velocidad de 25 SP con 65.8 % de cumplimiento del compromiso, lead time de 14.2 días, 82.9 % de builds exitosos y 50 % de despliegues fallidos.",
+      "conclusion_calidad": "Línea base de la calidad (índice 0/100): los 14 KPI de ISO/IEC 25010 están en rojo. Tiempo de respuesta de 1943 ms, CPU al 82.2 %, cobertura de pruebas de 42.1 %, 6 vulnerabilidades críticas, SUS de 61.3 y deuda técnica de 141 h."
     },
     {
       "sprint": "S02",
       "nombre": "Registro y autenticación de pacientes",
-      "conclusion": "Mejora el proceso (índice de proceso de 4 a 21): el cumplimiento del compromiso sube a 78.8 % y no hay despliegues fallidos. El producto sigue con todos sus KPI en rojo (índice de producto de 0)."
+      "conclusion_proceso": "Primera mejora del proceso (índice de 4 a 21): el cumplimiento del compromiso sube a 78.8 %, el lead time baja a 11.8 días y no hay despliegues fallidos, que es el primer KPI en verde. Siguen 8 KPI en rojo y los builds exitosos bajan a 78.7 %.",
+      "conclusion_calidad": "La calidad del producto sigue con los 14 KPI en rojo (índice 0), aunque hay avances: requisitos implementados 73.0 %, tiempo de respuesta de 1775 ms, 5 vulnerabilidades críticas y deuda técnica de 123 h."
     },
     {
       "sprint": "S03",
       "nombre": "Agenda de médicos y disponibilidad",
-      "conclusion": "Retroceso leve del proceso (índice de 21 a 12): aunque la velocidad sube a 29 SP, el cumplimiento del compromiso baja a 72.5 %. El producto empieza a moverse: 4 vulnerabilidades críticas (eran 6) y cobertura de pruebas de 50.2 %."
+      "conclusion_proceso": "Retroceso del proceso (índice de 21 a 12): la velocidad sube a 29 SP, pero el cumplimiento del compromiso baja a 72.5 % y solo hay 1 despliegue, con lo que la frecuencia de despliegue pasa a rojo. Mejoran la desviación de la estimación (21.8 %) y el DRE (85.7 %). Quedan 10 KPI en rojo.",
+      "conclusion_calidad": "Primer KPI de calidad fuera del rojo: el uso de CPU baja a 79.6 % y queda en alerta (índice 4). Tiempo de respuesta de 1687 ms, cobertura de 50.2 %, 4 vulnerabilidades críticas y SUS de 65.6. Siguen 13 KPI en rojo."
     },
     {
       "sprint": "S04",
       "nombre": "Reserva de citas (MVP interno)",
-      "conclusion": "Primer MVP: la completitud funcional llega a 80.9 % y la velocidad a 31 SP. Aun así 20 de los 26 KPI siguen en rojo y falló 1 de los 2 despliegues (50 % de tasa de fallo), lo que muestra que el MVP todavía es frágil."
+      "conclusion_proceso": "Proceso con altibajos (índice 17): velocidad de 31 SP, cumplimiento de 81.6 %, cycle time de 4.6 días y revisión de PR de 14.1 h. Pero falla 1 de 2 despliegues (50 %) y el DRE cae a 78.9 %. Siguen 8 KPI en rojo.",
+      "conclusion_calidad": "Primer MVP funcional: requisitos implementados llega a 80.9 %, pruebas de integración a 90.9 %, quedan 3 vulnerabilidades críticas y la deuda técnica baja a 107 h (índice 7). El MTBF cae a 56 h y el tiempo de respuesta empeora a 1714 ms. Siguen 12 KPI en rojo."
     },
     {
       "sprint": "S05",
       "nombre": "Notificaciones y recordatorios",
-      "conclusion": "De los 26 KPI, la mitad sale del rojo: quedan 13 críticos (antes 20) y 13 en alerta. Los builds exitosos suben a 87.5 % y el uso de CPU baja a 70.1 % (era 80.7 %). El índice global pasa de 12 a 25."
+      "conclusion_proceso": "El proceso mejora con claridad (índice 33): de 8 KPI en rojo a 4. Builds exitosos de 87.5 %, MTTR de 7.9 h y 3 despliegues. Siguen en rojo la desviación de la estimación (20.9 %), el lead time (10.2 días), la tasa de fallo de cambios (33.3 %) y la densidad de defectos (5.0).",
+      "conclusion_calidad": "La calidad empieza a moverse (índice 18): el tiempo de respuesta baja a 1485 ms, la CPU a 70.1 %, las pruebas de integración suben a 91.4 % y la complejidad baja a 14.0. Cobertura de 58 %, deuda técnica de 95 h y SUS de 65.6. Quedan 9 KPI en rojo."
     },
     {
       "sprint": "S06",
       "nombre": "Pagos en línea",
-      "conclusion": "Mejor sprint de proceso hasta ahora (índice de proceso de 50): 36 SP de velocidad, 90 % de cumplimiento del compromiso y 92.3 % de builds exitosos. Entre los 26 KPI aparecen los primeros 2 en verde y solo 9 siguen en rojo."
+      "conclusion_proceso": "Mejor sprint de proceso hasta ahora (índice 50): velocidad de 36 SP, cumplimiento del compromiso de 90 % y builds exitosos de 92.3 %. Hay 2 KPI en verde (cumplimiento y 0 % de fallo de cambios). Solo quedan en rojo el MTTR (8.4 h) y la densidad de defectos (4.59).",
+      "conclusion_calidad": "La calidad avanza (índice 25): requisitos implementados de 83.8 %, tiempo de respuesta de 1438 ms, éxito de tareas de 80 % y disponibilidad de 98.71 %. Siguen en rojo 7 KPI, entre ellos las vulnerabilidades críticas (3), el MTBF (67.2 h) y la cobertura (59.7 %)."
     },
     {
       "sprint": "S07",
       "nombre": "Estabilización y corrección de defectos",
-      "conclusion": "Se consolida la calidad: la eficiencia de eliminación de defectos (DRE) llega a 90.2 % y cumple su meta, y la cobertura sube a 64.5 %. Solo quedan 5 de los 26 KPI en rojo. La velocidad baja a 34 SP, coherente con un sprint dedicado a corregir."
+      "conclusion_proceso": "Sprint de estabilización (índice 46): el DRE llega a 90.2 % y cumple su meta, y el MTTR baja a 6.0 h. La velocidad baja a 34 SP, coherente con un sprint dedicado a corregir. En rojo quedan la tasa de fallo de cambios (33.3 %) y la densidad de defectos (4.61).",
+      "conclusion_calidad": "Salto de calidad (índice 39): el MTBF sube a 112 h, la CPU baja a 60.8 %, la cobertura sube a 64.5 % y la deuda técnica baja a 76 h. Solo quedan 3 KPI en rojo: requisitos implementados (84.2 %), vulnerabilidades críticas (3) y endpoints con autenticación (93.3 %)."
     },
     {
       "sprint": "S08",
       "nombre": "Historia clínica básica",
-      "conclusion": "La completitud funcional llega a 88.6 % y la disponibilidad a 99.0 %. Solo 2 de los 26 KPI siguen en rojo, pero ninguno cumple todavía su meta: 24 están en alerta (índice global de 46)."
+      "conclusion_proceso": "El proceso mantiene su ritmo (índice 42): velocidad de 38 SP, cumplimiento de 84.4 %, lead time de 8.0 días y MTTR de 5.4 h. Ningún KPI cumple su meta y quedan 2 en rojo (tasa de fallo de cambios con 33.3 % y densidad de defectos con 4.3).",
+      "conclusion_calidad": "Ya no hay KPI en rojo (índice 50), pero los 14 están en alerta y ninguno cumple su meta. Requisitos implementados de 88.6 %, disponibilidad de 99.0 %, 2 vulnerabilidades críticas, endpoints con autenticación de 96.8 % y SUS de 72.6."
     },
     {
       "sprint": "S09",
       "nombre": "Optimización de rendimiento",
-      "conclusion": "El tiempo de respuesta baja a 1070 ms (1140 ms en S08) y el DRE sube a 94.9 %. Pero la velocidad cae a 32 SP y el cumplimiento del compromiso a 78 %: el avance se frena en planificación (índice global de 52)."
+      "conclusion_proceso": "El proceso baja el ritmo aunque mejora en calidad (índice 54): la desviación de la estimación llega a 11.8 % y el DRE a 94.9 %, con 0 % de fallo de cambios. La velocidad cae a 32 SP, el cumplimiento a 78 % y el lead time sube a 10.6 días, el único KPI en rojo.",
+      "conclusion_calidad": "Avance moderado (índice 50): tiempo de respuesta de 1070 ms, cobertura de 71.2 %, deuda técnica de 63 h y despliegue en entorno nuevo de 38 min. Los 14 KPI siguen en alerta y el SUS se estanca en 72.6."
     },
     {
       "sprint": "S10",
       "nombre": "Seguridad y auditoría",
-      "conclusion": "Queda 1 vulnerabilidad crítica (eran 2) y la cobertura de pruebas supera el 75 % (75.8 %). El índice global se mantiene en 52, pero el de producto sube de 50 a 54."
+      "conclusion_proceso": "El proceso se mantiene en 50: velocidad de 34 SP, cumplimiento de 85 %, cycle time de 3.2 días y 5 despliegues, con la frecuencia de despliegue en verde. Retroceden la tasa de fallo de cambios (20 %) y el DRE (88.9 %). La densidad de defectos (4.74) es el único KPI en rojo.",
+      "conclusion_calidad": "Sprint de seguridad y calidad (índice 54): queda 1 vulnerabilidad crítica, la cobertura supera el 75 % (75.8 %), el tiempo de respuesta baja a 809 ms y la deuda técnica a 52 h. El tiempo de despliegue en entorno nuevo (30 min) cumple su meta."
     },
     {
       "sprint": "S11",
       "nombre": "App móvil (PWA) y accesibilidad",
-      "conclusion": "Gran salto: 12 de los 26 KPI en verde (eran 2) y el índice global sube de 52 a 71. Ya no hay vulnerabilidades críticas, los builds exitosos llegan a 98.4 % y el puntaje SUS es de 76.8, por encima de su meta de 75."
+      "conclusion_proceso": "Gran salto del proceso (índice 67): 5 KPI en verde (lead time de 6.9 días, cycle time de 3.0, 98.4 % de builds exitosos, 5 despliegues y 0 % de fallo de cambios). La densidad de defectos (4.24) sigue siendo el único KPI en rojo.",
+      "conclusion_calidad": "Gran salto de calidad (índice 75): 7 KPI en verde. Ya no hay vulnerabilidades críticas, los endpoints con autenticación llegan a 100 %, el tiempo de respuesta baja a 749 ms, el éxito de tareas sube a 90 % y el SUS a 76.8, por encima de su meta."
     },
     {
       "sprint": "S12",
       "nombre": "Pruebas de aceptación y lanzamiento v1.0",
-      "conclusion": "Cierre del proyecto: de los 26 KPI, 20 están en verde, 6 en alerta y ninguno crítico (índice global de 88/100). Tiempo de respuesta de 470 ms, cobertura de 83.3 % y deuda técnica de 28 h. Quedan en alerta: velocidad (39 de 40 SP), cumplimiento del compromiso (86.7 % frente a 90 %), cycle time, densidad de defectos, tasa de fallo de cambios y completitud funcional."
+      "conclusion_proceso": "Cierre del proceso con índice 79: 7 KPI en verde, 5 en alerta y ninguno en rojo. Desviación de la estimación de 6.6 %, lead time de 4.4 días, MTTR de 2.4 h y DRE de 92.3 %. En alerta quedan la velocidad (39 de 40 SP), el cumplimiento (86.7 % frente a 90 %), el cycle time, la tasa de fallo de cambios y la densidad de defectos.",
+      "conclusion_calidad": "Cierre de la calidad con índice 96: 13 de 14 KPI en verde. Tiempo de respuesta de 470 ms, CPU de 55.6 %, disponibilidad de 99.71 %, MTBF de 168 h, cobertura de 83.3 % y deuda técnica de 28 h. Solo queda en alerta la completitud funcional (94.4 % de requisitos implementados)."
     }
   ]
 }
