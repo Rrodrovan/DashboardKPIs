@@ -19,6 +19,13 @@ def config():
     return cargar_config()
 
 
+def test_cada_sprint_tiene_nombre_y_conclusion(datos):
+    from kpis import cargar_proyecto
+    info = {s["sprint"]: s for s in cargar_proyecto()["sprints"]}
+    assert set(info) == set(datos["sprint"])
+    assert all(s["nombre"].strip() and s["conclusion"].strip() for s in info.values())
+
+
 def test_datos_tienen_todas_las_columnas_y_12_sprints(datos):
     assert list(datos.columns) == COLUMNAS
     assert len(datos) == 12

@@ -9,7 +9,7 @@ from dash import Dash, Input, Output, State, dash_table, dcc, html, no_update
 
 from datos import cargar_datos
 from exportar_powerbi import exportar as exportar_powerbi
-from kpis import PUNTAJE, calcular_series, cargar_config, guardar_config, resumen_por_area
+from kpis import PUNTAJE, calcular_series, cargar_config, cargar_proyecto, guardar_config, resumen_por_area
 
 COLORES = {"verde": "#1f9d55", "amarillo": "#d4a017", "rojo": "#d64545"}
 ETIQUETA = {"verde": "Cumple", "amarillo": "En alerta", "rojo": "Crítico"}
@@ -18,6 +18,9 @@ GRUPOS = {"proceso": "Proceso de ingeniería de software", "iso25010": "Calidad 
 DATOS = cargar_datos()
 SPRINTS = list(DATOS["sprint"])
 CONFIG_INICIAL = cargar_config()
+INFO_SPRINT = {x["sprint"]: x for x in cargar_proyecto()["sprints"]}  # nombre y conclusión de cada sprint
+FECHA_FIN = dict(zip(DATOS["sprint"], DATOS["fecha_fin"]))
+OPCIONES_SPRINT = [{"label": f"{sp} · {INFO_SPRINT[sp]['nombre']}", "value": sp} for sp in SPRINTS]
 exportar_powerbi(CONFIG_INICIAL)  # tablas en data/powerbi/ para Power BI
 
 app = Dash(__name__, title="Dashboard de KPIs", suppress_callback_exceptions=True)
@@ -95,6 +98,16 @@ def grafico_velocidad(hasta):
     return fig
 
 
+def panel_sprint(sprint):
+    """Nombre del sprint y su conclusión."""
+    info = INFO_SPRINT[sprint]
+    return html.Div(className="sprint-info", children=[
+        html.Div(f"{sprint} · cierre {FECHA_FIN[sprint]}", className="sprint-fecha"),
+        html.H2(info["nombre"], className="sprint-nombre"),
+        html.P([html.B("Conclusión del sprint: "), info["conclusion"]]),
+    ])
+
+
 def seccion_grupo(grupo, sprint, config):
     kpis = [k for k in config["kpis"] if k["grupo"] == grupo]
     series = calcular_series(DATOS, kpis)
@@ -108,6 +121,7 @@ def seccion_grupo(grupo, sprint, config):
 
     opciones = [{"label": f"{k['area']} — {k['nombre']}", "value": k["id"]} for k in kpis]
     return html.Div([
+        panel_sprint(sprint),
         html.H2(GRUPOS[grupo]),
         conteo_estados(actual),
         html.Div(graficos, className="fila-graficos"),
@@ -156,7 +170,7 @@ app.layout = html.Div(className="pagina", children=[
         html.Div([html.H1("Dashboard de KPIs — Proceso de desarrollo de software"),
                   html.Div(f"Proyecto: {CONFIG_INICIAL['proyecto']} · datos simulados por sprint", className="sub")]),
         html.Div([html.Label("Sprint"),
-                  dcc.Dropdown(id="sel-sprint", options=SPRINTS, value=SPRINTS[-1], clearable=False)],
+                  dcc.Dropdown(id="sel-sprint", options=OPCIONES_SPRINT, value=SPRINTS[-1], clearable=False)],
                  className="sel-sprint"),
     ]),
     dcc.Tabs(id="tabs", value="proceso", children=[

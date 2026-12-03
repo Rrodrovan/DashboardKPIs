@@ -3,7 +3,7 @@ body { margin: 0; background: #f4f6f9; font-family: "Segoe UI", system-ui, sans-
 .encabezado { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; margin-bottom: 16px; }
 .encabezado h1 { font-size: 24px; margin: 0 0 4px; color: #1a365d; }
 .sub { color: #4a5568; font-size: 14px; }
-.sel-sprint { width: 160px; }
+.sel-sprint { width: 360px; max-width: 100%; }
 .sel-sprint label { font-size: 13px; color: #4a5568; }
 h2 { font-size: 20px; margin: 24px 0 12px; color: #1a365d; }
 h3 { font-size: 16px; margin: 28px 0 12px; color: #2d3748; }
@@ -27,3 +27,7 @@ h3 { font-size: 16px; margin: 28px 0 12px; color: #2d3748; }
 .boton { margin-top: 16px; background: #2b6cb0; color: white; border: none; padding: 10px 18px; border-radius: 6px; cursor: pointer; font-size: 14px; }
 .boton:hover { background: #2c5282; }
 .msg { margin-left: 14px; font-size: 14px; }
+.sprint-info { background: white; border-radius: 8px; border-left: 6px solid #2b6cb0; padding: 14px 20px; margin-top: 8px; }
+.sprint-info .sprint-nombre { margin: 2px 0 8px; }
+.sprint-info p { margin: 4px 0 0; }
+.sprint-fecha { font-size: 12px; color: #718096; text-transform: uppercase; letter-spacing: .04em; }

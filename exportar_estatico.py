@@ -59,7 +59,8 @@ def _conteo_html(series_sprint) -> str:
 def construir_datos() -> dict:
     config = cargar_config()
     sprints = app.SPRINTS
-    datos = {"proyecto": config["proyecto"], "sprints": sprints, "grupos": {}}
+    datos = {"proyecto": config["proyecto"], "sprints": sprints, "grupos": {},
+             "etiquetas": {sp: f"{sp} · {app.INFO_SPRINT[sp]['nombre']}" for sp in sprints}}
     for grupo, titulo in app.GRUPOS.items():
         kpis = [k for k in config["kpis"] if k["grupo"] == grupo]
         series = calcular_series(app.DATOS, kpis)
@@ -67,7 +68,11 @@ def construir_datos() -> dict:
         for i, sprint in enumerate(sprints):
             actual = series[series["sprint"] == sprint].set_index("id")
             previo = series[series["sprint"] == sprints[i - 1]].set_index("id") if i > 0 else None
+            info = app.INFO_SPRINT[sprint]
             por_sprint[sprint] = {
+                "info": (f'<div class="sprint-info"><div class="sprint-fecha">{sprint} · cierre {app.FECHA_FIN[sprint]}</div>'
+                         f'<h2 class="sprint-nombre">{html.escape(info["nombre"])}</h2>'
+                         f'<p><b>Conclusión del sprint:</b> {html.escape(info["conclusion"])}</p></div>'),
                 "conteo": _conteo_html(actual),
                 "tarjetas": "".join(_tarjeta_html(k, actual.loc[k["id"]], previo.loc[k["id"]] if previo is not None else None)
                                     for k in kpis),
@@ -123,7 +128,7 @@ const cont = document.getElementById("contenido");
 let grupo = Object.keys(DATOS.grupos)[0];
 
 document.getElementById("sub").textContent = "Proyecto: " + DATOS.proyecto + " · datos simulados por sprint";
-DATOS.sprints.forEach(s => sel.add(new Option(s, s)));
+DATOS.sprints.forEach(s => sel.add(new Option(DATOS.etiquetas[s], s)));
 sel.value = DATOS.sprints[DATOS.sprints.length - 1];
 
 Object.entries(DATOS.grupos).forEach(([g, info]) => {
@@ -140,7 +145,7 @@ function dibujar(id, fig) {
 function render() {
   const sprint = sel.value, info = DATOS.grupos[grupo], d = info.sprints[sprint];
   tabs.querySelectorAll(".tab").forEach(b => b.classList.toggle("activa", b.dataset.grupo === grupo));
-  cont.innerHTML =
+  cont.innerHTML = d.info +
     "<h2>" + info.titulo + "</h2>" + d.conteo +
     '<div class="fila-graficos"><div class="panel" id="g-areas"></div>' +
     (d.velocidad ? '<div class="panel" id="g-vel"></div>' : "") + "</div>" +

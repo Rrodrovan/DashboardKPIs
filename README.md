@@ -2,7 +2,9 @@
 
 Práctica de Ingeniería de Software II (UAM). El dashboard mide, sprint a sprint, el
 **proceso de ingeniería de software** y la **calidad del producto según ISO/IEC 25010**
-para el proyecto *Sistema Integrado de Evaluaciones* (datos simulados, 12 sprints).
+para el proyecto *MediAgenda* (plataforma de citas médicas; datos simulados, 12 sprints).
+Cada sprint tiene un **nombre** y una **conclusión** que explica, con los valores de los KPI,
+qué se logró en ese sprint (se editan en `proyecto.json`).
 
 ## 1. Investigación de herramientas
 
@@ -28,9 +30,11 @@ DashboardKPIs/
 ├── datos.py            # genera/carga data/mediciones.csv (datos simulados)
 ├── exportar_powerbi.py # tablas para Power BI en data/powerbi/
 ├── powerbi/            # script de Python para Power BI y medidas DAX
+├── proyecto.json       # nombre y conclusión de cada sprint
+├── exportar_estatico.py # versión estática para GitHub Pages (docs/index.html)
 ├── config_kpis.json    # catálogo de KPIs: fórmula, unidad, meta, umbral de alerta
 ├── assets/estilo.css   # estilos
-└── tests/test_kpis.py  # 18 pruebas automáticas
+└── tests/test_kpis.py  # 19 pruebas automáticas
 ```
 
 1. Abrir la carpeta en PyCharm (File → Open) y usar un intérprete Python 3.11+.
@@ -127,3 +131,11 @@ consultas de `powerbi/*.m` (pegadas en *Consulta en blanco → Editor avanzado*)
 Relaciones: `fact_kpis[kpi_id] → dim_kpis[kpi_id]` y `fact_kpis[sprint] → dim_sprints[sprint]`.
 **Ojo:** la detección automática de Power BI crea una relación incorrecta
 `dim_sprints[orden] ↔ dim_kpis[orden]`; hay que eliminarla y activar la de `kpi_id`.
+
+## 6. Publicación en GitHub Pages
+
+GitHub Pages solo sirve archivos estáticos, por lo que no puede ejecutar `app.py` (Dash necesita
+un servidor Python). Para publicar se genera una versión estática equivalente:
+`python exportar_estatico.py` crea `docs/index.html` (misma información, selector de sprint y
+pestañas; sin la pestaña *Configuración*). Pages se sirve desde la rama `main`, carpeta `/docs`.
+Después de cambiar datos, metas o `proyecto.json`, vuelve a ejecutar el script y sube el cambio.

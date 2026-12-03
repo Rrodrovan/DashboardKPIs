@@ -3,7 +3,7 @@
 Genera en data/powerbi/:
   - fact_kpis.csv     una fila por (sprint, KPI): valor, meta, alerta, estado, puntaje
   - dim_kpis.csv      catálogo de KPIs (grupo, área, subcaracterística, fórmula, unidad, dirección)
-  - dim_sprints.csv   sprints con su fecha de cierre y orden
+  - dim_sprints.csv   sprints con su nombre, conclusión, fecha de cierre y orden
   - mediciones.csv    datos crudos por sprint
 
 Se ejecuta solo al iniciar app.py y cada vez que se guarda la configuración, así Power BI
@@ -15,7 +15,7 @@ from pathlib import Path
 import pandas as pd
 
 from datos import cargar_datos
-from kpis import PUNTAJE, calcular_series, cargar_config
+from kpis import PUNTAJE, calcular_series, cargar_config, cargar_proyecto
 
 CARPETA = Path(__file__).parent / "data" / "powerbi"
 
@@ -34,9 +34,12 @@ def tablas_powerbi(datos: pd.DataFrame | None = None, config: dict | None = None
         "orden": i + 1,
     } for i, k in enumerate(kpis)])
 
+    info = {x["sprint"]: x for x in cargar_proyecto()["sprints"]}
     dim_sprints = pd.DataFrame({
         "sprint": datos["sprint"], "fecha_fin": pd.to_datetime(datos["fecha_fin"]).dt.date,
         "orden": range(1, len(datos) + 1),
+        "nombre": [info[sp]["nombre"] for sp in datos["sprint"]],
+        "conclusion": [info[sp]["conclusion"] for sp in datos["sprint"]],
     })
 
     serie = calcular_series(datos, kpis)

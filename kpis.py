@@ -9,6 +9,7 @@ from pathlib import Path
 import pandas as pd
 
 RUTA_CONFIG = Path(__file__).parent / "config_kpis.json"
+RUTA_PROYECTO = Path(__file__).parent / "proyecto.json"
 
 VERDE, AMARILLO, ROJO = "verde", "amarillo", "rojo"
 PUNTAJE = {VERDE: 100, AMARILLO: 50, ROJO: 0}
@@ -58,6 +59,12 @@ def cargar_config() -> dict:
     if sin_calculo:
         raise ValueError(f"KPIs sin función de cálculo en kpis.py: {sin_calculo}")
     return config
+
+
+def cargar_proyecto() -> dict:
+    """Proyecto evaluado y, por sprint, su nombre y conclusión (proyecto.json)."""
+    with open(RUTA_PROYECTO, encoding="utf-8") as f:
+        return json.load(f)
 
 
 def guardar_config(config: dict) -> None:
